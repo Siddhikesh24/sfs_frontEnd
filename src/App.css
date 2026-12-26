@@ -1,0 +1,136 @@
+*{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0%;
+}
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 16px;
+  background-color: #5b2a86;
+}
+
+.nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: 32px auto;
+  padding: 24px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #0000001a;
+}
+
+.container h1 {
+  margin-top: 0;
+  font-size: 32px;
+  text-align: center;
+}
+
+.form-control {
+  margin-bottom: 18px;
+}
+
+.form-control label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.form-control input[type="text"],
+.form-control input[type="number"],
+.form-control input[type="file"],
+.form-control textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.form-control textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-control input[type="radio"] {
+  margin: 0 6px 0 12px;
+}
+
+.form-control input[type="radio"]:first-of-type {
+  margin-left: 0;
+}
+
+button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 4px;
+  background-color: #5b2a86;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #452066;
+}
+
+.reviews-table {
+  width: 90%;
+  margin: 32px auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.reviews-table th,
+.reviews-table td {
+  padding: 12px;
+  border: 1px solid #cccccc;
+  text-align: left;
+}
+
+.reviews-table th {
+  background-color: #5b2a86;
+  color: white;
+}
+
+.reviews-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.reviews-table tr:hover {
+  background-color: #eee5f5;
+}
+
+img {
+  width: 30px;
+  height: auto;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .container {
+    box-sizing: border-box;
+    width: 95%;
+    padding: 18px;
+  }
+
+  .container h1 {
+    font-size: 26px;
+  }
+
+  .reviews-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
